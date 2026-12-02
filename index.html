@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5 нових фішок Figma</title>
+<meta name="description" content="Гайд від RTEM Design: як увімкнути 5 нових функцій Figma (листопад 2026) і готові промпти для агента.">
+<meta property="og:title" content="5 нових фішок Figma — гайд RTEM Design">
+<meta property="og:description" content="Як увімкнути 5 нових функцій Figma (листопад 2026) і готові промпти для агента.">
+<meta property="og:image" content="https://rtem88.github.io/figma-5/og.jpg">
+<meta property="og:url" content="https://rtem88.github.io/figma-5/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0d0f;--card:#17171a;--line:rgba(255,255,255,.1);--tx:#f4f3ef;--mut:rgba(244,243,239,.62);
+--c1:#F24E1E;--c2:#A259FF;--c3:#1ABCFE;--c4:#0ACF83;--c5:#FF7262}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f5f4f0;--card:#fff;--line:rgba(0,0,0,.09);--tx:#0d0d0f;--mut:rgba(13,13,15,.6)}}
+:root[data-theme="light"]{--bg:#f5f4f0;--card:#fff;--line:rgba(0,0,0,.09);--tx:#0d0d0f;--mut:rgba(13,13,15,.6)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:40px 16px 80px}
+.kick{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+h1{font-size:clamp(40px,9vw,72px);line-height:1;margin:14px 0 18px;font-weight:900;letter-spacing:-.02em}
+h1 .five{background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3),var(--c4));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:19px;margin:0 0 28px}
+.bars{display:flex;gap:6px;margin:28px 0 34px}.bars i{flex:1;height:5px;border-radius:3px;background:var(--c)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px}
+nav a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:99px;color:var(--tx);text-decoration:none;font-weight:600;font-size:14px}
+nav a b{width:8px;height:8px;border-radius:50%;background:var(--c)}
+section{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px 22px;margin:0 0 18px}
+.num{font-weight:900;font-size:56px;line-height:1;color:var(--c)}
+h2{font-size:28px;line-height:1.15;margin:8px 0 12px;font-weight:800}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}.meta span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--tx)}
+h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:20px 0 8px}
+ol{padding-left:22px;margin:0}li{margin:4px 0}
+.prompt{position:relative;background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:14px;padding:14px 16px 14px 16px;margin:8px 0;font-size:15px}
+.prompt button{position:absolute;top:8px;right:8px;font:600 12px Inter,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:99px;padding:4px 10px;cursor:pointer}
+.prompt p{margin:0;padding-right:70px}
+.note{font-size:14px;color:var(--mut);margin-top:12px}
+footer{margin-top:40px;padding:28px 22px;border-radius:28px;background:var(--tx);color:var(--bg)}
+footer h2{margin-top:0}footer a{color:inherit;font-weight:700}
+.src{font-size:13px;color:var(--mut);margin-top:26px}.src a{color:inherit}
+</style></head>
+<body><div class="wrap">
+<div class="kick">RTEM Design · гайд</div>
+<h1><span class="five">5</span> нових фішок Figma</h1>
+<p class="lead">Оновлення листопада 2026: де їх знайти, як увімкнути і готові промпти для агента Figma, щоб спробувати за 5 хвилин.</p>
+<div class="bars"><i style="--c:var(--c1)"></i><i style="--c:var(--c2)"></i><i style="--c:var(--c3)"></i><i style="--c:var(--c4)"></i><i style="--c:var(--c5)"></i></div>
+<nav>
+<a href="#f1" style="--c:var(--c1)"><b></b>3D-трансформ</a><a href="#f2" style="--c:var(--c2)"><b></b>Motion: пружини</a><a href="#f3" style="--c:var(--c3)"><b></b>Code layers</a><a href="#f4" style="--c:var(--c4)"><b></b>Кілька картинок</a><a href="#f5" style="--c:var(--c5)"><b></b>Агент у FigJam і Slides</a>
+</nav>
+
+<section id="f1" style="--c:var(--c1)"><div class="num">01</div><h2>3D-трансформ</h2>
+<div class="meta"><span>Figma Design</span><span>12 листопада 2026</span><span>новий ефект</span></div>
+<p>Обертайте будь-який об'єкт по осях X, Y і Z ручками прямо на канвасі, з живим прев'ю. Перспектива і глибина налаштовуються, тож можна збирати цілі 3D-сцени з плоских фреймів.</p>
+<h3>Як увімкнути</h3><ol><li>Виділіть фрейм, картинку або текст.</li><li>У панелі праворуч: <b>Effects → +</b> і оберіть <b>3D transform</b>.</li><li>Тягніть ручки осей на канвасі або задайте кути, перспективу й глибину в панелі.</li><li>Щоб оживити, додайте анімацію в Motion: поворот, переворот картки, зміну перспективи.</li><li>У Dev Mode скопіюйте CSS або передайте макет кодинг-агенту через Figma MCP.</li></ol>
+<h3>Промпти для агента</h3>
+<div class="prompt"><p>Розклади ці 5 карток продукту у 3D-сцену: віяло з поворотом по Y від −30° до 30°, перспектива 1200, глибина між картками 80.</p></div>
+<div class="prompt"><p>Зроби з цього заголовка 3D-хвилю: кожне слово нахилене по X на 20°, по Z з кроком 8°, як типографіка на постері.</p></div>
+</section>
+
+<section id="f2" style="--c:var(--c2)"><div class="num">02</div><h2>Motion: фізика пружин і прев'ю стилів</h2>
+<div class="meta"><span>Figma Design</span><span>10 листопада 2026</span><span>Motion</span></div>
+<p>Пружини з фізикою: маса, жорсткість і згасання (тривалість підлаштовується сама), як в iOS та Android. Пружини можна зберегти в дизайн-систему. Кожен стиль анімації програється на вашому макеті ще до того, як ви його застосуєте. Прев'ю Lottie видно до експорту.</p>
+<h3>Як увімкнути</h3><ol><li>Відкрийте анімацію шару в Motion.</li><li>В <b>Easing</b> оберіть <b>Spring</b> і перемкніть на <b>Physics</b>.</li><li>Підберіть Mass / Stiffness / Damping і стежте за кривою.</li><li>Наведіть курсор на стиль у бібліотеці анімацій, щоб побачити його на макеті.</li><li>Експорт: <b>Lottie</b>, з прев'ю перед збереженням.</li></ol>
+<h3>Промпти для агента</h3>
+<div class="prompt"><p>Додай кнопці «Купити» пружинну анімацію натискання: маса 1, жорсткість 300, згасання 20, масштаб 0.96 → 1.</p></div>
+<div class="prompt"><p>Збережи цю пружину як токен motion/spring/snappy у нашій дизайн-системі і застосуй до всіх модалок.</p></div>
+</section>
+
+<section id="f3" style="--c:var(--c3)"><div class="num">03</div><h2>Code layers: живий прототип на канвасі</h2>
+<div class="meta"><span>open beta</span><span>усі платні плани</span><span>витрачає AI-кредити</span></div>
+<p>Справжній працюючий код просто на канвасі. Агент збирає code layer з виділених фреймів і тепер враховує ваші prototype-зв'язки, тож переходи між екранами переносяться автоматично. Ще варіанти: веб-сторінка через Chrome-розширення, підключений GitHub-репозиторій або порожній шар.</p>
+<h3>Як спробувати</h3><ol><li>Виділіть екрани з налаштованими prototype-переходами.</li><li>Відкрийте агента і оберіть <b>Build this with code</b>.</li><li>Клікайте, скрольте, заповнюйте форми просто на канвасі.</li></ol>
+<div class="prompt"><p>Збери з цих трьох екранів робочий прототип: валідація email у формі, календар з вибором дати, кнопка «Підтвердити» веде на квиток.</p></div>
+<div class="prompt"><p>Додай до прототипу стан завантаження 600 мс після «Підтвердити» і повідомлення про помилку, якщо поле email порожнє.</p></div>
+<p class="note">Потрібен доступ на редагування. Code layers витрачають AI-кредити.</p>
+</section>
+
+<section id="f4" style="--c:var(--c4)"><div class="num">04</div><h2>Кілька зображень з одного промпту</h2>
+<div class="meta"><span>Design · FigJam · Slides · Draw</span><span>18 листопада 2026</span></div>
+<p>У Make image або Edit image отримуйте 2, 4 або 6 варіантів за раз, або запустіть один промпт одразу на трьох моделях і порівняйте поруч. Найкращий кладете на канвас.</p>
+<h3>Як увімкнути</h3><ol><li>Виділіть фрейм-плейсхолдер або картинку, відкрийте <b>Make image</b> / <b>Edit image</b>.</li><li>У меню моделей позначте кілька моделей або задайте кількість: 2 / 4 / 6.</li><li><b>Place on canvas</b> для вибраного варіанта.</li></ol>
+<div class="prompt"><p>Група туристів на гірському хребті на світанку, редакційне фото, теплий бічний світ, 35 мм.</p></div>
+<div class="prompt"><p>Те саме фото, але крупніший план, взуття і камені на передньому плані, мала глибина різкості.</p></div>
+</section>
+
+<section id="f5" style="--c:var(--c5)"><div class="num">05</div><h2>Агент Figma у FigJam, Slides і Dev Mode</h2>
+<div class="meta"><span>усі платні плани</span><span>19–23 листопада 2026</span></div>
+<p>Агент тепер працює і на дошках, і в презентаціях. Він підтягує контекст з Hex, Slack та Asana, перетворює хаотичну дошку на Spec і збирає з нього презентацію за вашим бренд-шаблоном, з чернеткою нотаток доповідача. У Dev Mode агент пояснює макет, порівнює версії, дає код і посилання на асети.</p>
+<h3>Промпти</h3>
+<div class="prompt"><p>Розклади ці стікери в матрицю impact / effort і підпиши квадранти.</p></div>
+<div class="prompt"><p>Зроби з цієї дошки Spec, а потім презентацію за шаблоном нашого бренду на 8 слайдів з нотатками доповідача.</p></div>
+<div class="prompt"><p>(Dev Mode) Що змінилося між цією і попередньою версією екрана? Дай CSS для картки і посилання на всі іконки.</p></div>
+</section>
+
+<footer><h2>Хочете сайт або дизайн під ключ?</h2>
+<p>Я Артем, RTEM Design. Збираю інтерактивні сайти й дизайн-системи на цих інструментах. Напишіть мені в Instagram <a href="https://instagram.com/rtem_design">@rtem_design</a>, обговоримо ваш проєкт.</p></footer>
+<p class="src">Джерела: <a href="https://www.figma.com/release-notes/">figma.com/release-notes</a> і <a href="https://help.figma.com/hc/en-us/articles/43663368947863-What-s-new-from-Config-India-2026">What's new from Config India 2026</a>. Назви меню можуть трохи відрізнятися залежно від плану й версії застосунку.</p>
+</div>
+<script>
+document.querySelectorAll('.prompt').forEach(p=>{const b=document.createElement('button');b.textContent='Копіювати';b.onclick=()=>{const t=p.querySelector('p').textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent='Скопійовано';setTimeout(()=>b.textContent='Копіювати',1500)}).catch(()=>{b.textContent='Виділіть текст'})};p.appendChild(b)});
+</script>
+</body></html>
